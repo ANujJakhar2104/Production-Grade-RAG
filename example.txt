@@ -1,0 +1,39 @@
+# Environment Configuration
+# Copy this file to .env and fill in your actual values
+
+# OpenAI Configuration
+OPENAI_API_KEY=your_openai_api_key_here
+OPENAI_MODEL=gpt-4-turbo-preview
+
+# Cohere Configuration (Alternative to OpenAI)
+COHERE_API_KEY=your_cohere_api_key_here
+COHERE_MODEL=command-light
+
+# Redis Configuration (for vector database)
+REDIS_HOST=localhost
+REDIS_PORT=6379
+REDIS_PASSWORD=
+REDIS_DB=0
+
+# Embedding Model Configuration
+EMBEDDING_MODEL=all-MiniLM-L6-v2
+EMBEDDING_DEVICE=cpu  # Options: cpu, cuda
+
+# Reranking Model
+RERANKER_MODEL=ms-marco-MiniLM-L-12-v2
+RERANKER_DEVICE=cpu
+
+# Database
+DATABASE_URL=sqlite:///./data/rag_system.db
+
+# Logging
+LOG_LEVEL=INFO
+LOG_FILE=./logs/rag_system.log
+
+# System Configuration
+CHUNK_SIZE=750
+CHUNK_OVERLAP=100
+TOP_K_RETRIEVAL=10
+TOP_K_FINAL=3
+BM25_WEIGHT=0.4
+SEMANTIC_WEIGHT=0.6
